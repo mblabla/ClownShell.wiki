@@ -5,4 +5,5 @@ so any windows PC should run it without any inconvinients and if it does not do 
 ### Tested Platforms: 
 
 > Windows 8,10,11
+
 > Linux Debian 11 
